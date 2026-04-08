@@ -29,7 +29,7 @@ L’horloge se met à jour automatiquement chaque seconde grâce à **setInterva
 
 ##  Structure du projet
 
-📁 horloge-numerique
+horloge-numerique
 │── index.html
 │── stylehorloge.css
 │── function mettreAJourHorloge().js
